@@ -1,0 +1,6 @@
+fastapi
+pydantic
+numpy
+scikit-learn
+gradio
+uvicorn
